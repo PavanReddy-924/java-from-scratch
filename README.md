@@ -7,7 +7,7 @@ Every topic has its own folder with:
 - **Code**: programs I wrote myself while practicing
 - **Mistakes**: errors I hit and how I fixed them
 
-I'm also learning Python alongside this: [python-from-scratch](#) *(add link)*
+I'm also learning Python alongside this: [python-from-scratch](#) *(https://github.com/PavanReddy-924/python-from-scratch)*
 
 ## Who is this for?
 Freshers and beginners who want to learn Java step by step, with simple explanations and real-life examples.
