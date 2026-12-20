@@ -57,7 +57,7 @@ You need the **JDK** installed. Check with `java -version` and `javac -version`.
 | Day | Date | Topic |
 |---|---|---|
 | 1 | 18 Dec 2026 | Setup and first program |
-| 2 | 19 Dec 2026 | Variables and DataTypes |
+| 2 | 20 Dec 2026 | Variables and DataTypes |
 
 ## Found a mistake?
 I'm learning too. If you spot an error in my notes or code, please open an issue or a pull request.
