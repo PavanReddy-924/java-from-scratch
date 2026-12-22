@@ -16,7 +16,7 @@ Freshers and beginners who want to learn Java step by step, with simple explanat
 
 - [x] 01 - Setup and first program
 - [x] 02 - Variables and data types
-- [ ] 03 - Operators and user input
+- [x] 03 - Operators and user input
 - [ ] 04 - Conditional statements (`if-else`, `switch`)
 - [ ] 05 - Loops (`for`, `while`, `do-while`)
 - [ ] 06 - Arrays
@@ -58,6 +58,8 @@ You need the **JDK** installed. Check with `java -version` and `javac -version`.
 |---|---|---|
 | 1 | 18 Dec 2026 | Setup and first program |
 | 2 | 20 Dec 2026 | Variables and DataTypes |
+| 3 | 23 Dec 2026 | Operators and Scanner class|
+
 
 ## Found a mistake?
 I'm learning too. If you spot an error in my notes or code, please open an issue or a pull request.
