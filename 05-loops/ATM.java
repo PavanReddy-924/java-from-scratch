@@ -2,25 +2,29 @@ import java.util.Scanner;
 
 public class ATM{
     public static void main(String args[]){
-        int PIN=1234;
+        int PIN=1234;//Fixed PIN
         int atmPin,i,choice,depositAmount,withdrawalAmount,successfullTransactions=0;
         double balance=10000;
         Scanner sc = new Scanner(System.in);
+        
+        //PIN checking up to 3 attempts
         for(i=1;i<=4;i++){
             if (i==4){
                 System.out.println("Card Blocked");
-                return;
+                return;//Program exits after 3 failed attempts
             }
             System.out.print("Enter PIN: ");
             atmPin=sc.nextInt();
             if (atmPin==1234){
-                System.out.println("Welcome!");
+                System.out.println("Welcome!");//If the PIN matches user enters the transactions
                 break;
             }
             else{
                 System.out.println("Wrong PIN! - Atempts left:"+(3-i));
             }
         }
+
+        //ATM menu and each case calculations
         do{
             System.out.println("Select a transaction from the menu(Choose the serial number):");
             System.out.println("1. Check Balance");
