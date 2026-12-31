@@ -20,7 +20,7 @@ Freshers and beginners who want to learn Java step by step, with simple explanat
 - [x] 04 - Conditional statements (`if-else`, `switch`)
 - [x] 05 - Loops (`for`, `while`, `do-while`)
 - [x] 06 - Arrays
-- [ ] 07 - Methods
+- [x] 07 - Methods
 - [ ] 08 - Strings
 - [ ] 09 - OOP: classes, objects, constructors
 - [ ] 10 - OOP: encapsulation, inheritance, polymorphism, abstraction, interfaces
@@ -62,6 +62,7 @@ You need the **JDK** installed. Check with `java -version` and `javac -version`.
 | 4 | 24 Dec 2026 | Conditionals if-else, switch|
 | 5 | 26 Dec 2026 | Loops (for, while, do-while)|
 | 6 | 28 Dec 2026 | Arrays |
+| 7 | 31 Dec 2026 | Methods |
 
 
 ## Found a mistake?

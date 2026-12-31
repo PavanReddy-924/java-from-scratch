@@ -178,7 +178,7 @@ double[] prices = {40, 60, 180, 15, 25};
 **How the program works:**
 1. Show the menu.
 2. Let the user order items repeatedly: item number, then quantity. After each, ask "Add more? (y/n)".
-3. Keep a running subtotal, and keep the ordered items and quantities in arrays or lists (your choice, but use an array for at least one of them).
+3. Keep the order in an int[] quantities array with one slot per menu item (new int[items.length]). When the user orders item number choice, add to quantities[choice - 1]. This works even though you don't know how many orders will come, and ordering the same item twice just adds to its slot.
 4. Calculate: subtotal, discount, amount after discount, GST on the discounted amount, and the final amount.
 5. Print the bill.
 
